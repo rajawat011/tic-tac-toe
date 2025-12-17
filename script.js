@@ -137,17 +137,22 @@ function varify() {
         winner = p3.innerText
         afterWon()
 
-    } 
+    } else {
 
-    for(let i= 0 ; i < allDivs.length; i++) {
-        if(allDivs[i].innerText != "") {
-            count++
-        }
+        for(let i= 0 ; i < allDivs.length; i++) {
 
-        if(count === 9) {
-            console.log("match draw")
+            if(allDivs[i].innerText != "") {
+                count++
+            }
+
+            if(count === 9) {
+                console.log("match draw")
+            }
         }
     }
+
+  
+
 }
 
 
